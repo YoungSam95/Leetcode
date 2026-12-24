@@ -6,6 +6,7 @@ import java.util.Set;
 
 /**
  * 672. 灯泡开关 Ⅱ
+ * 第二次
  */
 public class Solution672 {
     public int flipLights(int n, int presses) {
